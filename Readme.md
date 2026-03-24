@@ -142,7 +142,7 @@ Feel free to use, modify, and distribute.
 
 ## 👤 Author
 
-**Karthik**  
+**ADE**  
 Azure Data Engineer | Python Enthusiast  
 [GitHub](https://github.com/YOUR_USERNAME) · [LinkedIn](https://linkedin.com/in/YOUR_PROFILE)
 
